@@ -2284,13 +2284,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/11/TWZ-American-Aircraft-Carrier-Fleet-Tracker-As-Of-November-20-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-11-29T10:14:58.305Z",
+      "createdAt": "2026-11-29T19:11:10.767Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 2796,
-        "reasoningTokens": 2441,
-        "totalTokens": 4181
+        "outputTokens": 3076,
+        "reasoningTokens": 2669,
+        "totalTokens": 4461
       },
       "result": {
         "sourceKey": "twz",
@@ -2300,35 +2300,35 @@
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea, east of Oman",
-            "lat": 20.5,
-            "lon": 59.5,
+            "locationName": "Gulf of Oman",
+            "lat": 25,
+            "lon": 57.7,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "USS GEORGE H.W. BUSH (CVN 77)",
-            "rationale": "The uppermost green carrier symbol is adjacent to the CVN-77 label near Oman. The estimate is placed just offshore in the Arabian Sea rather than on the land overlapped by the large stylized icon."
+            "evidenceText": "The green carrier silhouette labeled “USS GEORGE H.W. BUSH (CVN 77)” appears near the northern end of the vertically spaced carrier group west of India.",
+            "rationale": "Estimated from the center of the labeled silhouette and shifted slightly offshore to ensure the coordinate lies in Gulf of Oman waters rather than on the adjacent Oman coastline."
           },
           {
             "hull": "CVN-71",
             "name": "USS Theodore Roosevelt",
             "locationName": "Arabian Sea",
-            "lat": 12.5,
-            "lon": 57,
+            "lat": 19.3,
+            "lon": 61.4,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "USS THEODORE ROOSEVELT (CVN 71)",
-            "rationale": "The middle green carrier symbol and label appear in the western Arabian Sea, distinctly south of CVN-77."
+            "evidenceText": "The green silhouette labeled “USS THEODORE ROOSEVELT (CVN 71)” is visibly positioned in the northern Arabian Sea, below and southeast of CVN-77.",
+            "rationale": "The coordinate follows the approximate center of its separate labeled silhouette and falls over open Arabian Sea water."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Western Indian Ocean",
-            "lat": 3.5,
-            "lon": 62,
+            "locationName": "Arabian Sea",
+            "lat": 13.2,
+            "lon": 61.8,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "USS GEORGE WASHINGTON (CVN 73)",
-            "rationale": "The southern green carrier symbol is adjacent to the CVN-73 label over the western Indian Ocean, well south of the Theodore Roosevelt symbol."
+            "evidenceText": "The green silhouette labeled “USS GEORGE WASHINGTON (CVN 73)” is the southernmost U.S. carrier shown, southwest of India and above the equatorial Indian Ocean.",
+            "rationale": "Estimated at the center of the distinct CVN-73 silhouette, preserving its north-south separation from CVN-71 and placing it over open water."
           }
         ]
       }
