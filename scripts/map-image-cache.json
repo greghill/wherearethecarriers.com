@@ -2388,19 +2388,19 @@
         ]
       }
     },
-    "gpt-5.6-sol|https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026|https://www.twz.com/wp-content/uploads/2026/11/TWZ-American-Aircraft-Carrier-Fleet-Tracker-As-Of-November-20-2026.png?w=768&h=432&quality=85|2026-10-27": {
+    "gpt-5.6-sol|https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026|https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85|2026-10-27": {
       "sourceKey": "twz",
       "model": "gpt-5.6-sol",
-      "imageUrl": "https://www.twz.com/wp-content/uploads/2026/11/TWZ-American-Aircraft-Carrier-Fleet-Tracker-As-Of-November-20-2026.png?w=768&h=432&quality=85",
+      "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-04T09:38:41.833Z",
+      "createdAt": "2026-12-04T18:59:47.590Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3375,
-        "reasoningTokens": 3002,
-        "totalTokens": 4760
+        "outputTokens": 3770,
+        "reasoningTokens": 3375,
+        "totalTokens": 5155
       },
       "result": {
         "sourceKey": "twz",
@@ -2410,35 +2410,35 @@
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Northern Arabian Sea, east of Oman",
-            "lat": 21.5,
-            "lon": 60.3,
+            "locationName": "Gulf of Aden–western Arabian Sea",
+            "lat": 13,
+            "lon": 52,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Green carrier symbol labeled “USS GEORGE H.W. BUSH (CVN 77)” immediately east of Oman.",
-            "rationale": "Position estimated from the carrier silhouette’s mast/center rather than the broad label; adjusted to nearby open water east of the Omani coast."
+            "evidenceText": "The green ship graphic labeled “USS GEORGE H.W. BUSH (CVN 77)” appears above the western Indian Ocean, north of the Theodore Roosevelt graphic.",
+            "rationale": "The graphic overlaps nearby land at map scale, so the estimate is anchored to adjacent open water southeast of Yemen, preserving its visual position and separation from CVN-71."
           },
           {
             "hull": "CVN-71",
             "name": "USS Theodore Roosevelt",
-            "locationName": "Arabian Sea",
-            "lat": 12.5,
-            "lon": 64.9,
+            "locationName": "Western Indian Ocean",
+            "lat": 5.5,
+            "lon": 52.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Green carrier symbol labeled “USS THEODORE ROOSEVELT (CVN 71)” in the central Arabian Sea.",
-            "rationale": "The estimated coordinate follows the center of the labeled carrier symbol and preserves its southeastward separation from CVN-77."
+            "evidenceText": "The green ship graphic labeled “USS THEODORE ROOSEVELT (CVN 71)” is shown immediately south of the CVN-77 graphic.",
+            "rationale": "Estimated from the center of the labeled ship symbol and placed over open water east of Somalia rather than on the African mainland."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Western Indian Ocean, west of the Maldives",
-            "lat": 2.6,
-            "lon": 69.6,
+            "locationName": "Philippine Sea",
+            "lat": 20.5,
+            "lon": 132.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Green carrier symbol labeled “USS GEORGE WASHINGTON (CVN 73)” near the equatorial western Indian Ocean.",
-            "rationale": "Position estimated at the carrier silhouette’s center, southwest of India and west of the Maldives, clearly over open water."
+            "evidenceText": "The green ship graphic labeled “USS GEORGE WASHINGTON (CVN 73)” appears east of the Philippines and south of Japan.",
+            "rationale": "The estimate follows the labeled ship symbol in the western Philippine Sea and is confirmed to lie over open water."
           }
         ]
       }
