@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T19:14:17.046Z",
-  "lastRunAt": "2026-12-06T19:14:17.046Z",
+  "generatedAt": "2026-12-07T01:50:28.706Z",
+  "lastRunAt": "2026-12-07T01:50:28.706Z",
   "sourceOutageGraceDays": 3,
   "sourceStatus": {
     "usni": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-06T19:14:18.374Z",
-      "lastSuccessAt": "2026-12-06T19:14:18.374Z",
+      "lastFetchedAt": "2026-12-07T01:50:29.657Z",
+      "lastSuccessAt": "2026-12-07T01:50:29.657Z",
       "firstErrorAt": null,
       "lastErrorAt": "2026-05-30T14:46:20.138Z",
       "consecutiveFailures": 0,
@@ -14,8 +14,8 @@
     },
     "stratfor": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-06T19:14:19.246Z",
-      "lastSuccessAt": "2026-12-06T19:14:19.246Z",
+      "lastFetchedAt": "2026-12-07T01:50:30.485Z",
+      "lastSuccessAt": "2026-12-07T01:50:30.485Z",
       "firstErrorAt": null,
       "lastErrorAt": "2026-12-01T19:06:34.367Z",
       "consecutiveFailures": 0,
@@ -23,8 +23,8 @@
     },
     "twz": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-06T19:14:19.395Z",
-      "lastSuccessAt": "2026-12-06T19:14:19.395Z",
+      "lastFetchedAt": "2026-12-07T01:50:30.620Z",
+      "lastSuccessAt": "2026-12-07T01:50:30.620Z",
       "firstErrorAt": null,
       "lastErrorAt": "2026-09-04T22:19:40.001Z",
       "consecutiveFailures": 0,
@@ -32,8 +32,8 @@
     },
     "gonavy": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-06T19:14:19.775Z",
-      "lastSuccessAt": "2026-12-06T19:14:19.775Z",
+      "lastFetchedAt": "2026-12-07T01:50:31.002Z",
+      "lastSuccessAt": "2026-12-07T01:50:31.002Z",
       "firstErrorAt": null,
       "lastErrorAt": null,
       "consecutiveFailures": 0,
@@ -41,8 +41,8 @@
     },
     "openaiImages": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-06T19:14:46.557Z",
-      "lastSuccessAt": "2026-12-06T19:14:46.557Z",
+      "lastFetchedAt": "2026-12-07T01:51:01.591Z",
+      "lastSuccessAt": "2026-12-07T01:51:01.591Z",
       "firstErrorAt": null,
       "lastErrorAt": null,
       "consecutiveFailures": 0,
