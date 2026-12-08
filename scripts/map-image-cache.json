@@ -2388,19 +2388,74 @@
         ]
       }
     },
+    "gpt-5.6-sol|https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026|https://news.usni.org/wp-content/uploads/2026/12/FT_12_07_26.jpg|2026-12-07": {
+      "sourceKey": "usni",
+      "model": "gpt-5.6-sol",
+      "imageUrl": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_07_26.jpg",
+      "articleUrl": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
+      "publishedAt": "2026-12-07",
+      "createdAt": "2026-12-08T01:52:52.335Z",
+      "usage": {
+        "inputTokens": 3752,
+        "cachedInputTokens": 0,
+        "outputTokens": 1271,
+        "reasoningTokens": 899,
+        "totalTokens": 5023
+      },
+      "result": {
+        "sourceKey": "usni",
+        "imageUrl": "https://news.usni.org/2026/12/07/usni-news-fleet-and-marine-tracker-dec-7-2026",
+        "publishedAt": "2026-12-07",
+        "carriers": [
+          {
+            "hull": "CVN-71",
+            "name": "USS Theodore Roosevelt",
+            "locationName": "Gulf of Oman",
+            "lat": 23.5,
+            "lon": 59,
+            "overWater": true,
+            "confidence": "medium",
+            "evidenceText": "The label “Theodore Roosevelt CSG” appears in the stacked group beside a yellow diamond near the Gulf of Oman.",
+            "rationale": "The shared diamond immediately adjacent to the stacked Roosevelt/Bush/Makin Island labels is placed over water east of Oman; the coordinate estimates that marker rather than the label center."
+          },
+          {
+            "hull": "CVN-77",
+            "name": "USS George H.W. Bush",
+            "locationName": "Gulf of Oman",
+            "lat": 23.5,
+            "lon": 59,
+            "overWater": true,
+            "confidence": "medium",
+            "evidenceText": "The label “George H.W. Bush CSG” appears in the stacked group beside the same yellow diamond near the Gulf of Oman.",
+            "rationale": "The map visually associates Bush with the shared diamond immediately below the label stack. The estimated point lies offshore in the Gulf of Oman."
+          },
+          {
+            "hull": "CVN-73",
+            "name": "USS George Washington",
+            "locationName": "Philippine Sea",
+            "lat": 22,
+            "lon": 134,
+            "overWater": true,
+            "confidence": "high",
+            "evidenceText": "The label “George Washington CSG” is directly above a yellow diamond east of Taiwan and the northern Philippines.",
+            "rationale": "The coordinate follows the adjacent diamond in the western Philippine Sea and remains close to the visible label while clearly lying over open water."
+          }
+        ]
+      }
+    },
     "gpt-5.6-sol|https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026|https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85|2026-10-27": {
       "sourceKey": "twz",
       "model": "gpt-5.6-sol",
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-07T11:26:49.907Z",
+      "createdAt": "2026-12-08T01:53:25.587Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 2786,
-        "reasoningTokens": 2422,
-        "totalTokens": 4171
+        "outputTokens": 2344,
+        "reasoningTokens": 1987,
+        "totalTokens": 3729
       },
       "result": {
         "sourceKey": "twz",
@@ -2410,35 +2465,35 @@
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea off Oman",
-            "lat": 19,
+            "locationName": "Arabian Sea",
+            "lat": 13.5,
             "lon": 59,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Visible green label: “USS GEORGE H.W. BUSH (CVN 77)” in the northwestern Arabian Sea.",
-            "rationale": "Placed at the waterborne end of the ship graphic adjacent to the label, east of Oman rather than over the Arabian Peninsula."
+            "evidenceText": "Green carrier marker labeled “USS GEORGE H.W. BUSH (CVN 77)” southwest of India.",
+            "rationale": "Estimated from the center of the labeled ship marker; the coordinate lies over the open Arabian Sea."
           },
           {
             "hull": "CVN-71",
             "name": "USS Theodore Roosevelt",
-            "locationName": "Western Arabian Sea",
-            "lat": 10.5,
-            "lon": 59,
+            "locationName": "Western Indian Ocean",
+            "lat": 2.5,
+            "lon": 52.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Visible green label: “USS THEODORE ROOSEVELT (CVN 71)” south of the Bush label.",
-            "rationale": "Estimated from the adjacent ship graphic and kept distinctly south of CVN-77 in open Arabian Sea water."
+            "evidenceText": "Separate green carrier marker labeled “USS THEODORE ROOSEVELT (CVN 71)” east of Africa and southwest of the Bush marker.",
+            "rationale": "Estimated from the center of its distinct labeled marker, preserving the visual separation from CVN-77; the coordinate is over open water."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "East China Sea east of Taiwan",
-            "lat": 25,
-            "lon": 126,
+            "locationName": "Philippine Sea",
+            "lat": 18.5,
+            "lon": 136,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Visible green label: “USS GEORGE WASHINGTON (CVN 73)” near Taiwan and the southwestern Japanese islands.",
-            "rationale": "Anchored to the ship graphic immediately above the label and placed over water east-northeast of Taiwan."
+            "evidenceText": "Green carrier marker labeled “USS GEORGE WASHINGTON (CVN 73)” east of the Philippines.",
+            "rationale": "Estimated from the center of the labeled ship marker; the coordinate lies over the open Philippine Sea."
           }
         ]
       }
