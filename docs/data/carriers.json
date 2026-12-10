@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T13:06:23.091Z",
-  "lastChangedAt": "2026-12-08T13:06:23.091Z",
+  "generatedAt": "2026-12-10T17:58:45.319Z",
+  "lastChangedAt": "2026-12-10T17:58:45.319Z",
   "carriers": [
     {
       "hull": "CVN-68",
@@ -144,21 +144,32 @@
       "status": "deployed",
       "locationName": "North Arabian Sea",
       "position": {
-        "lat": 20,
-        "lon": 64
+        "lat": 13.8,
+        "lon": 66.4
       },
-      "positionPrecision": "region",
+      "positionPrecision": "image_estimate",
       "confidence": "high",
       "evidence": "corroborated",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "summary": "Aircraft Carrier Locations places USS Theodore Roosevelt in or near North Arabian Sea.",
       "sources": [
         {
           "role": "primary",
           "usedFor": [
+            "coordinate_refinement"
+          ],
+          "publisher": "Stratfor Worldview",
+          "title": "U.S. Naval Update Map: Dec. 10, 2026",
+          "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-09/u-s-naval-update-map-dec-10-2026/b284a4a4da6a8924",
+          "publishedAt": "2026-12-10",
+          "note": "Image estimate: The lower of two closely spaced orange/red dots in the Arabian Sea is directly beside the “CVN 71” label.",
+          "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261209-20display.png"
+        },
+        {
+          "role": "primary",
+          "usedFor": [
             "status",
             "location",
-            "position",
             "summary"
           ],
           "publisher": "GoNavy.jp",
@@ -176,16 +187,6 @@
           "publishedAt": "2026-12-07",
           "note": "Text context: Aircraft carrier USS Theodore Roosevelt (CVN-71) is operating in the Arabian Sea.",
           "imageUrl": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_07_26.jpg"
-        },
-        {
-          "role": "backup",
-          "usedFor": [],
-          "publisher": "Stratfor Worldview",
-          "title": "U.S. Naval Update Map: Dec. 3, 2026",
-          "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-02/u-s-naval-update-map-dec-3-2026/88abbbf6e986b47d",
-          "publishedAt": "2026-12-03",
-          "note": "Image estimate: The lower dark-orange dot beside the right edge of the “CVN 71” label lies in the Arabian Sea southwest of India.",
-          "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261202-20display.png"
         },
         {
           "role": "backup",
@@ -214,11 +215,11 @@
           "title": "Where Are The Aircraft Carriers?: October 27, 2026",
           "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
           "publishedAt": "2026-10-27",
-          "note": "Image estimate: Visible green carrier symbol labeled “USS THEODORE ROOSEVELT (CVN 71)” in the central Arabian Sea.",
+          "note": "Image estimate: The green carrier symbol labeled “USS THEODORE ROOSEVELT (CVN 71)” is shown south of the George H.W. Bush marker in the Arabian Sea.",
           "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85"
         }
       ],
-      "lastChangedAt": "2026-12-08T13:06:23.091Z"
+      "lastChangedAt": "2026-12-10T17:58:45.319Z"
     },
     {
       "hull": "CVN-72",
@@ -264,21 +265,32 @@
       "status": "deployed",
       "locationName": "Northern Philippine Sea",
       "position": {
-        "lat": 22,
+        "lat": 17.3,
         "lon": 132
       },
-      "positionPrecision": "region",
+      "positionPrecision": "image_estimate",
       "confidence": "high",
       "evidence": "corroborated",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "summary": "Aircraft Carrier Locations places USS George Washington in or near Northern Philippine Sea.",
       "sources": [
         {
           "role": "primary",
           "usedFor": [
+            "coordinate_refinement"
+          ],
+          "publisher": "Stratfor Worldview",
+          "title": "U.S. Naval Update Map: Dec. 10, 2026",
+          "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-09/u-s-naval-update-map-dec-10-2026/b284a4a4da6a8924",
+          "publishedAt": "2026-12-10",
+          "note": "Image estimate: The orange/red current-position dot immediately left of the “CVN 73” label is east of Luzon and west of Guam.",
+          "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261209-20display.png"
+        },
+        {
+          "role": "primary",
+          "usedFor": [
             "status",
             "location",
-            "position",
             "summary"
           ],
           "publisher": "GoNavy.jp",
@@ -310,16 +322,6 @@
         {
           "role": "backup",
           "usedFor": [],
-          "publisher": "Stratfor Worldview",
-          "title": "U.S. Naval Update Map: Dec. 3, 2026",
-          "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-02/u-s-naval-update-map-dec-3-2026/88abbbf6e986b47d",
-          "publishedAt": "2026-12-03",
-          "note": "Image estimate: The orange current-position dot immediately left of the “CVN 73” label is in the southern South China Sea, separate from the teal LHD 8 track.",
-          "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261202-20display.png"
-        },
-        {
-          "role": "backup",
-          "usedFor": [],
           "publisher": "The War Zone",
           "title": "Where Are The Aircraft Carriers?: October 27, 2026",
           "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
@@ -334,11 +336,11 @@
           "title": "Where Are The Aircraft Carriers?: October 27, 2026",
           "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
           "publishedAt": "2026-10-27",
-          "note": "Image estimate: Visible green carrier symbol labeled “USS GEORGE WASHINGTON (CVN 73)” east of the Philippines and south of Japan.",
+          "note": "Image estimate: The green carrier symbol labeled “USS GEORGE WASHINGTON (CVN 73)” appears east of the Philippines and south of Japan.",
           "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85"
         }
       ],
-      "lastChangedAt": "2026-12-08T13:06:23.091Z"
+      "lastChangedAt": "2026-12-10T17:58:45.319Z"
     },
     {
       "hull": "CVN-74",
@@ -464,21 +466,32 @@
       "status": "deployed",
       "locationName": "North Arabian Sea",
       "position": {
-        "lat": 20,
-        "lon": 64
+        "lat": 17.3,
+        "lon": 67.9
       },
-      "positionPrecision": "region",
+      "positionPrecision": "image_estimate",
       "confidence": "high",
       "evidence": "corroborated",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "summary": "Aircraft Carrier Locations places USS George H.W. Bush in or near North Arabian Sea.",
       "sources": [
         {
           "role": "primary",
           "usedFor": [
+            "coordinate_refinement"
+          ],
+          "publisher": "Stratfor Worldview",
+          "title": "U.S. Naval Update Map: Dec. 10, 2026",
+          "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-09/u-s-naval-update-map-dec-10-2026/b284a4a4da6a8924",
+          "publishedAt": "2026-12-10",
+          "note": "Image estimate: The upper orange/red dot in the Arabian Sea sits immediately below the “CVN 77” label.",
+          "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261209-20display.png"
+        },
+        {
+          "role": "primary",
+          "usedFor": [
             "status",
             "location",
-            "position",
             "summary"
           ],
           "publisher": "GoNavy.jp",
@@ -520,25 +533,15 @@
         {
           "role": "backup",
           "usedFor": [],
-          "publisher": "Stratfor Worldview",
-          "title": "U.S. Naval Update Map: Dec. 3, 2026",
-          "url": "https://worldview.ranenetwork.com/content/analysis/2026-12-02/u-s-naval-update-map-dec-3-2026/88abbbf6e986b47d",
-          "publishedAt": "2026-12-03",
-          "note": "Image estimate: A distinct orange dot below the “CVN 77” label appears offshore west of India, above the CVN 71 marker and below the blue LHD 4 marker.",
-          "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261202-20display.png"
-        },
-        {
-          "role": "backup",
-          "usedFor": [],
           "publisher": "The War Zone",
           "title": "Where Are The Aircraft Carriers?: October 27, 2026",
           "url": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
           "publishedAt": "2026-10-27",
-          "note": "Image estimate: Visible green carrier symbol labeled “USS GEORGE H.W. BUSH (CVN 77)” in the northern Arabian Sea.",
+          "note": "Image estimate: The green carrier symbol labeled “USS GEORGE H.W. BUSH (CVN 77)” appears in the northern Arabian Sea, west of India.",
           "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?w=768&h=432&quality=85"
         }
       ],
-      "lastChangedAt": "2026-12-08T13:06:23.091Z"
+      "lastChangedAt": "2026-12-10T17:58:45.319Z"
     },
     {
       "hull": "CVN-78",
