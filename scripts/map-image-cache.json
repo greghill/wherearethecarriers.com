@@ -2581,13 +2581,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-15T12:37:28.032Z",
+      "createdAt": "2026-12-16T06:30:11.752Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 4005,
-        "reasoningTokens": 3624,
-        "totalTokens": 5390
+        "outputTokens": 3341,
+        "reasoningTokens": 2938,
+        "totalTokens": 4726
       },
       "result": {
         "sourceKey": "twz",
@@ -2597,35 +2597,35 @@
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Northern Arabian Sea, off Pakistan",
-            "lat": 24.6,
-            "lon": 62.8,
+            "locationName": "Gulf of Oman / northern Arabian Sea",
+            "lat": 23,
+            "lon": 61.5,
             "overWater": true,
-            "confidence": "low",
-            "evidenceText": "A green deployed marker and label reading “USS GEORGE H.W. BUSH (CVN 77)” appear above the other Arabian Sea ship labels.",
-            "rationale": "The graphic overlaps the nearby land outline, so the estimate is anchored to the label and adjusted to the nearest consistent open-water position off Pakistan."
+            "confidence": "medium",
+            "evidenceText": "A green deployed-carrier graphic labeled “USS GEORGE H.W. BUSH (CVN 77)” appears over the northern Arabian Sea, west of India and south of Iran/Pakistan.",
+            "rationale": "The approximate point is anchored near the label’s western end and shifted to adjacent open water rather than the nearby continental coastline."
           },
           {
             "hull": "CVN-71",
             "name": "USS Theodore Roosevelt",
-            "locationName": "Northern Arabian Sea",
-            "lat": 21.8,
-            "lon": 61.2,
+            "locationName": "Western Arabian Sea",
+            "lat": 16,
+            "lon": 59,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "A separate green deployed marker and label reading “USS THEODORE ROOSEVELT (CVN 71)” appear southwest of the Bush label.",
-            "rationale": "Estimated from the marker-label grouping and placed over open Arabian Sea water while preserving its separation from CVN-77."
+            "evidenceText": "A separate green deployed-carrier graphic labeled “USS THEODORE ROOSEVELT (CVN 71)” is visible south of the George H.W. Bush label.",
+            "rationale": "Placed in open Arabian Sea water near the label anchor, preserving the map’s clear north-south separation from CVN-77."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
             "locationName": "Yokosuka, Japan",
             "lat": 35.3,
-            "lon": 139.67,
+            "lon": 139.7,
             "overWater": true,
             "confidence": "high",
-            "evidenceText": "The blue “USS GEORGE WASHINGTON (CVN 73)” marker is shown directly beside the labeled YOKOSUKA port symbol.",
-            "rationale": "The carrier is explicitly associated with Yokosuka; coordinates represent the naval-port waterfront."
+            "evidenceText": "The blue “USS GEORGE WASHINGTON (CVN 73)” at-port graphic is adjacent to the map’s labeled YOKOSUKA homeport marker.",
+            "rationale": "The carrier is shown at Yokosuka; coordinates represent the naval-port waterfront rather than inland Japan."
           }
         ]
       }
