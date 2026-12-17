@@ -2625,13 +2625,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-17T12:53:22.652Z",
+      "createdAt": "2026-12-17T18:21:49.614Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3755,
-        "reasoningTokens": 3351,
-        "totalTokens": 5140
+        "outputTokens": 3179,
+        "reasoningTokens": 2788,
+        "totalTokens": 4564
       },
       "result": {
         "sourceKey": "twz",
@@ -2639,37 +2639,37 @@
         "publishedAt": "2026-10-27",
         "carriers": [
           {
-            "hull": "CVN-71",
-            "name": "USS Theodore Roosevelt",
-            "locationName": "Indian Ocean southeast of Sri Lanka",
-            "lat": 7.2,
-            "lon": 82.3,
+            "hull": "CVN-77",
+            "name": "USS George H.W. Bush",
+            "locationName": "Arabian Sea off Oman",
+            "lat": 20.8,
+            "lon": 60.3,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green “USS THEODORE ROOSEVELT (CVN 71)” label is visible south of India, with its adjacent carrier marker near Sri Lanka.",
-            "rationale": "The marker nearest the CVN-71 label is placed over open Indian Ocean water southeast of Sri Lanka; farther green marks belong to other labeled ships."
+            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” label is attached to a carrier-shaped marker near the western end of its displayed track.",
+            "rationale": "The marker visually falls near the Oman coast; the estimate is anchored just offshore in the Arabian Sea to keep the position over water."
+          },
+          {
+            "hull": "CVN-71",
+            "name": "USS Theodore Roosevelt",
+            "locationName": "Bay of Bengal",
+            "lat": 7.5,
+            "lon": 89,
+            "overWater": true,
+            "confidence": "medium",
+            "evidenceText": "The green “USS THEODORE ROOSEVELT (CVN 71)” label and associated carrier symbol appear in the central Bay of Bengal portion of the map.",
+            "rationale": "Estimated from the carrier-shaped symbol adjacent to the labeled green track, rather than from the track’s distant endpoints."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Yokosuka, Japan",
-            "lat": 35.29,
-            "lon": 139.67,
-            "overWater": true,
-            "confidence": "high",
-            "evidenceText": "The blue “USS GEORGE WASHINGTON (CVN 73)” label and ship symbol appear beside the named YOKOSUKA port marker.",
-            "rationale": "The map explicitly associates CVN-73 with Yokosuka, so the coordinate is placed in Yokosuka's harbor rather than inland or at the displaced label text."
-          },
-          {
-            "hull": "CVN-77",
-            "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea",
-            "lat": 20.5,
-            "lon": 64.2,
+            "locationName": "Western Pacific southeast of Japan",
+            "lat": 28.5,
+            "lon": 151.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” label has an adjacent carrier marker in the northern Arabian Sea.",
-            "rationale": "The carrier symbol touching the CVN-77 label is west of India and southeast of Oman, over open Arabian Sea water."
+            "evidenceText": "The blue “USS GEORGE WASHINGTON (CVN 73)” label has a carrier-shaped symbol east-southeast of the Yokosuka marker.",
+            "rationale": "The estimate follows the visible ship symbol offshore in the western Pacific, not the separate Yokosuka homeport square."
           }
         ]
       }
