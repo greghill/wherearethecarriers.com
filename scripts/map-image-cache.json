@@ -2575,19 +2575,63 @@
         ]
       }
     },
+    "gpt-5.6-sol|https://worldview.ranenetwork.com/content/analysis/2026-12-16/u-s-naval-update-map-dec-17-2026/19452df88a7d0136|https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261216-20display.png|2026-12-17": {
+      "sourceKey": "stratfor",
+      "model": "gpt-5.6-sol",
+      "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261216-20display.png",
+      "articleUrl": "https://worldview.ranenetwork.com/content/analysis/2026-12-16/u-s-naval-update-map-dec-17-2026/19452df88a7d0136",
+      "publishedAt": "2026-12-17",
+      "createdAt": "2026-12-17T05:42:00.915Z",
+      "usage": {
+        "inputTokens": 3455,
+        "cachedInputTokens": 0,
+        "outputTokens": 1825,
+        "reasoningTokens": 1523,
+        "totalTokens": 5280
+      },
+      "result": {
+        "sourceKey": "stratfor",
+        "imageUrl": "https://worldview.ranenetwork.com/content/analysis/2026-12-16/u-s-naval-update-map-dec-17-2026/19452df88a7d0136",
+        "publishedAt": "2026-12-17",
+        "carriers": [
+          {
+            "hull": "CVN-71",
+            "name": "USS Theodore Roosevelt",
+            "locationName": "Arabian Sea",
+            "lat": 16.6,
+            "lon": 61.5,
+            "overWater": true,
+            "confidence": "high",
+            "evidenceText": "The orange dot immediately beside the “CVN 71” label is the western of the two orange carrier markers in the Arabian Sea.",
+            "rationale": "The label-adjacent marker plots over open water east of Oman, at approximately 16.6°N, 61.5°E."
+          },
+          {
+            "hull": "CVN-77",
+            "name": "USS George H.W. Bush",
+            "locationName": "Arabian Sea",
+            "lat": 17.3,
+            "lon": 65.2,
+            "overWater": true,
+            "confidence": "high",
+            "evidenceText": "The orange dot directly below the “CVN 77” label is the eastern of the two orange carrier markers in the Arabian Sea.",
+            "rationale": "The label-adjacent marker is separately plotted east of CVN-71 over open Arabian Sea water, at approximately 17.3°N, 65.2°E."
+          }
+        ]
+      }
+    },
     "gpt-5.6-sol|https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026|https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?w=768&h=432&quality=85|2026-10-27": {
       "sourceKey": "twz",
       "model": "gpt-5.6-sol",
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-16T23:58:32.671Z",
+      "createdAt": "2026-12-17T05:42:38.883Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 2151,
-        "reasoningTokens": 1787,
-        "totalTokens": 3536
+        "outputTokens": 3370,
+        "reasoningTokens": 2983,
+        "totalTokens": 4755
       },
       "result": {
         "sourceKey": "twz",
@@ -2597,35 +2641,35 @@
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea",
-            "lat": 23,
-            "lon": 65.5,
+            "locationName": "Northern Arabian Sea",
+            "lat": 24,
+            "lon": 66,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Green carrier marker adjacent to the “USS GEORGE H.W. BUSH (CVN 77)” label in the northern Arabian Sea.",
-            "rationale": "Estimated from the ship-shaped marker next to the label and placed offshore, southwest of Pakistan."
+            "evidenceText": "Green deployed marker beside the visible label “USS GEORGE H.W. BUSH (CVN 77)” in the northwestern Indian Ocean.",
+            "rationale": "Estimated from the carrier symbol adjacent to the label and placed in open water south of Pakistan rather than on the nearby landmass."
           },
           {
             "hull": "CVN-71",
             "name": "USS Theodore Roosevelt",
-            "locationName": "Andaman Sea",
-            "lat": 10.5,
-            "lon": 90.5,
+            "locationName": "Arabian Sea west of India",
+            "lat": 17.5,
+            "lon": 72.3,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Green carrier marker adjacent to the “USS THEODORE ROOSEVELT (CVN 71)” label west of the Andaman and Nicobar region.",
-            "rationale": "Estimated from the eastern ship-shaped marker associated with the carrier label, over open water."
+            "evidenceText": "Green deployed marker beside the visible label “USS THEODORE ROOSEVELT (CVN 71)” west of India.",
+            "rationale": "Anchored to the nearby carrier symbol, separate from CVN-77, and shifted slightly offshore to ensure the estimate lies over the Arabian Sea."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Yokosuka, Japan",
-            "lat": 35.29,
-            "lon": 139.67,
+            "locationName": "Western Pacific east of Japan",
+            "lat": 30.5,
+            "lon": 147,
             "overWater": true,
-            "confidence": "high",
-            "evidenceText": "Blue “USS GEORGE WASHINGTON (CVN 73)” label is anchored to the map’s named YOKOSUKA port marker.",
-            "rationale": "The map explicitly shows the carrier at Yokosuka; coordinates represent the naval port on Tokyo Bay."
+            "confidence": "medium",
+            "evidenceText": "Blue marker and carrier symbol beside the visible label “USS GEORGE WASHINGTON (CVN 73)” east of Yokosuka.",
+            "rationale": "Estimated at the symbol adjacent to the label in open Pacific water, not at the Yokosuka port square or along the full blue label bar."
           }
         ]
       }
