@@ -2625,13 +2625,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-14-2026.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-19T00:27:39.523Z",
+      "createdAt": "2026-12-19T06:07:44.395Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3770,
-        "reasoningTokens": 3370,
-        "totalTokens": 5155
+        "outputTokens": 4337,
+        "reasoningTokens": 3931,
+        "totalTokens": 5722
       },
       "result": {
         "sourceKey": "twz",
@@ -2641,35 +2641,35 @@
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea",
-            "lat": 23,
-            "lon": 65,
+            "locationName": "Northern Arabian Sea, south of Pakistan",
+            "lat": 24,
+            "lon": 67,
             "overWater": true,
-            "confidence": "medium",
-            "evidenceText": "The green carrier graphic labeled “USS GEORGE H.W. BUSH (CVN 77)” is visible over the northwestern Indian Ocean region.",
-            "rationale": "Estimated from the carrier symbol and adjacent label anchor, placing the point in open Arabian Sea water south of Pakistan rather than on the nearby landmass."
+            "confidence": "low",
+            "evidenceText": "The green USS GEORGE H.W. BUSH (CVN 77) label and carrier symbol appear over the northwestern Indian Ocean portion of the map.",
+            "rationale": "The stylized symbol appears displaced onto the Pakistan coast, so the estimate is moved immediately south to open water while preserving its visual longitude and regional placement."
           },
           {
             "hull": "CVN-71",
             "name": "USS Theodore Roosevelt",
-            "locationName": "Bay of Bengal",
+            "locationName": "Andaman Sea",
             "lat": 10.5,
-            "lon": 91,
+            "lon": 94,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green carrier graphic labeled “USS THEODORE ROOSEVELT (CVN 71)” appears over the eastern Indian Ocean/Bay of Bengal portion of the map.",
-            "rationale": "The estimate follows the symbol adjacent to the label and lies in open water west of the Andaman and Nicobar Islands."
+            "evidenceText": "The green USS THEODORE ROOSEVELT (CVN 71) label connects to a carrier symbol near the eastern end of the green graphic, west of Southeast Asia.",
+            "rationale": "The symbol visually falls in the Andaman Sea between the Andaman Islands and Thailand; the coordinate preserves that marker placement and lies over water."
           },
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Western North Pacific east of Japan",
-            "lat": 33,
-            "lon": 148,
+            "locationName": "Western North Pacific, east-southeast of Japan",
+            "lat": 32,
+            "lon": 163,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The blue carrier graphic labeled “USS GEORGE WASHINGTON (CVN 73)” is shown immediately east of the Yokosuka homeport marker.",
-            "rationale": "Estimated at the carrier symbol near the label, several degrees east of Japan in open Pacific water; the separate white Yokosuka square is the homeport marker."
+            "evidenceText": "The blue USS GEORGE WASHINGTON (CVN 73) label has a carrier symbol offshore to the east-southeast of Japan.",
+            "rationale": "The estimate follows the carrier symbol rather than the nearby Yokosuka homeport square and places it in open Pacific water."
           }
         ]
       }
