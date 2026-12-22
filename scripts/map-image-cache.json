@@ -2680,13 +2680,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-22T03:52:44.805Z",
+      "createdAt": "2026-12-22T11:26:37.726Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 2817,
-        "reasoningTokens": 2526,
-        "totalTokens": 4202
+        "outputTokens": 1835,
+        "reasoningTokens": 1552,
+        "totalTokens": 3220
       },
       "result": {
         "sourceKey": "twz",
@@ -2697,23 +2697,23 @@
             "hull": "CVN-73",
             "name": "USS George Washington",
             "locationName": "Bay of Bengal",
-            "lat": 18,
-            "lon": 93.7,
+            "lat": 18.5,
+            "lon": 89.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green “USS GEORGE WASHINGTON (CVN 73)” callout points to a small marker in the northeastern Bay of Bengal.",
-            "rationale": "Estimated from the small marker adjacent to the callout endpoint, west of the Myanmar coast. The coordinate was kept offshore rather than on the nearby landmass."
+            "evidenceText": "The green “USS GEORGE WASHINGTON (CVN 73)” label points to a small marker in the northeastern Bay of Bengal.",
+            "rationale": "Estimated from the marker immediately adjacent to the label’s pointed end, adjusted slightly southwest to ensure the coordinate remains offshore rather than on the Bangladesh–Myanmar coast."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "South China Sea west of the Philippines",
-            "lat": 13.5,
-            "lon": 119.8,
+            "locationName": "Sulu Sea",
+            "lat": 9.2,
+            "lon": 120.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” callout terminates near the central Philippines.",
-            "rationale": "The marker is visually close to the Philippine archipelago; the estimate is placed in open water immediately west of Mindoro, preserving the map-indicated position while avoiding island interiors."
+            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” label terminates at a marker among the waters southwest of the Philippines.",
+            "rationale": "The plotted endpoint appears in the Sulu Sea between Palawan and Mindanao; the coordinate preserves the visual placement while avoiding nearby islands."
           }
         ]
       }
