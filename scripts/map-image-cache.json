@@ -2735,13 +2735,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-23T15:45:15.248Z",
+      "createdAt": "2026-12-23T21:17:05.315Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 2545,
-        "reasoningTokens": 2254,
-        "totalTokens": 3930
+        "outputTokens": 1835,
+        "reasoningTokens": 1550,
+        "totalTokens": 3220
       },
       "result": {
         "sourceKey": "twz",
@@ -2751,24 +2751,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Northern Bay of Bengal",
-            "lat": 20.5,
+            "locationName": "Bay of Bengal",
+            "lat": 20,
             "lon": 91.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The USS GEORGE WASHINGTON (CVN 73) label is anchored to the northern of two closely aligned carrier markers in the Bay of Bengal.",
-            "rationale": "Estimated from the small marker adjacent to the label, placing it offshore in the northern Bay of Bengal rather than on the nearby Bangladesh–Myanmar landmass."
+            "evidenceText": "The map visibly labels “USS GEORGE WASHINGTON (CVN 73)” with its adjacent green marker near the northeastern Bay of Bengal.",
+            "rationale": "Estimated from the marker at the label’s eastern end and placed just offshore in the Bay of Bengal rather than on the nearby Bangladesh–Myanmar landmass."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Central Bay of Bengal",
-            "lat": 14.2,
-            "lon": 91.5,
+            "locationName": "Sulu Sea",
+            "lat": 8.5,
+            "lon": 118.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The USS GEORGE H.W. BUSH (CVN 77) label is anchored to a separate marker south of the CVN-73 marker.",
-            "rationale": "Estimated directly from the label-adjacent marker and kept separate from CVN-73; the coordinate lies over open water in the central Bay of Bengal."
+            "evidenceText": "The map visibly labels “USS GEORGE H.W. BUSH (CVN 77)” with an adjacent green marker west of the southern Philippines.",
+            "rationale": "The marker at the label’s eastern end appears over the waters between Palawan and the southern Philippine islands; the coordinate preserves that visual placement over water."
           }
         ]
       }
