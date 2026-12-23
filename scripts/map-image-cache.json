@@ -2680,13 +2680,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-23T00:25:58.786Z",
+      "createdAt": "2026-12-23T07:10:31.575Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3392,
-        "reasoningTokens": 3106,
-        "totalTokens": 4777
+        "outputTokens": 3795,
+        "reasoningTokens": 3518,
+        "totalTokens": 5180
       },
       "result": {
         "sourceKey": "twz",
@@ -2696,24 +2696,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Northern Bay of Bengal",
-            "lat": 21.3,
-            "lon": 90.5,
+            "locationName": "Arabian Sea",
+            "lat": 16,
+            "lon": 55,
             "overWater": true,
-            "confidence": "medium",
-            "evidenceText": "The green label “USS GEORGE WASHINGTON (CVN 73)” terminates beside a carrier marker in the northern Bay of Bengal.",
-            "rationale": "Estimated from the marker immediately adjacent to the label; positioned just offshore in open water rather than on the nearby Bangladesh/India landmass."
+            "confidence": "low",
+            "evidenceText": "Green deployed-status label reading “USS GEORGE WASHINGTON (CVN 73)” over the northwestern Indian Ocean.",
+            "rationale": "Estimated from the water-side anchor of the visible label near the Arabian Peninsula; placed in open Arabian Sea water rather than over adjacent land."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Central Bay of Bengal",
-            "lat": 13.5,
-            "lon": 90.5,
+            "locationName": "Bay of Bengal, east of Sri Lanka",
+            "lat": 11,
+            "lon": 83,
             "overWater": true,
-            "confidence": "medium",
-            "evidenceText": "The green label “USS GEORGE H.W. BUSH (CVN 77)” is anchored beside a separate carrier marker farther south in the Bay of Bengal.",
-            "rationale": "Estimated from the marker closest to the label, preserving the visible north-south separation from CVN-73 and placing the coordinate over open water."
+            "confidence": "low",
+            "evidenceText": "Green deployed-status label reading “USS GEORGE H.W. BUSH (CVN 77)” beginning near Sri Lanka and extending eastward.",
+            "rationale": "Estimated from the label’s western anchor and moved slightly offshore into the Bay of Bengal to ensure the coordinate lies over open water."
           }
         ]
       }
