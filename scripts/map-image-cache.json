@@ -2674,19 +2674,74 @@
         ]
       }
     },
+    "gpt-5.6-sol|https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026|https://news.usni.org/wp-content/uploads/2026/12/FT_12_21_26_a.jpg|2026-12-23": {
+      "sourceKey": "usni",
+      "model": "gpt-5.6-sol",
+      "imageUrl": "https://news.usni.org/wp-content/uploads/2026/12/FT_12_21_26_a.jpg",
+      "articleUrl": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+      "publishedAt": "2026-12-23",
+      "createdAt": "2026-12-23T15:44:45.902Z",
+      "usage": {
+        "inputTokens": 3752,
+        "cachedInputTokens": 0,
+        "outputTokens": 1655,
+        "reasoningTokens": 1264,
+        "totalTokens": 5407
+      },
+      "result": {
+        "sourceKey": "usni",
+        "imageUrl": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+        "publishedAt": "2026-12-23",
+        "carriers": [
+          {
+            "hull": "CVN-71",
+            "name": "USS Theodore Roosevelt",
+            "locationName": "Arabian Sea",
+            "lat": 21.5,
+            "lon": 64,
+            "overWater": true,
+            "confidence": "medium",
+            "evidenceText": "The label “Theodore Roosevelt CSG” appears in a grouped label beside a yellow marker in the northern Arabian Sea.",
+            "rationale": "The adjacent shared marker is east of Oman and southwest of Pakistan. The estimate is placed in open Arabian Sea water rather than on the Arabian Peninsula."
+          },
+          {
+            "hull": "CVN-77",
+            "name": "USS George H.W. Bush",
+            "locationName": "Arabian Sea",
+            "lat": 21.5,
+            "lon": 64,
+            "overWater": true,
+            "confidence": "medium",
+            "evidenceText": "The label “George H.W. Bush CSG” is grouped with Theodore Roosevelt CSG and Makin Island ARG beside the same yellow Arabian Sea marker.",
+            "rationale": "The map depicts the grouped forces at one marker in the northern Arabian Sea; the coordinate preserves that shared visual position over open water."
+          },
+          {
+            "hull": "CVN-73",
+            "name": "USS George Washington",
+            "locationName": "Yokosuka, Japan",
+            "lat": 35.3,
+            "lon": 139.7,
+            "overWater": true,
+            "confidence": "high",
+            "evidenceText": "The label “George Washington CSG — Yokosuka, Japan” is anchored to the eastern of two nearby markers in Japan.",
+            "rationale": "The marker explicitly denotes Yokosuka, so the estimate is placed at the port on Tokyo Bay and kept separate from the USS Tripoli marker at Sasebo."
+          }
+        ]
+      }
+    },
     "gpt-5.6-sol|https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026|https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85|2026-10-27": {
       "sourceKey": "twz",
       "model": "gpt-5.6-sol",
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-23T07:10:31.575Z",
+      "createdAt": "2026-12-23T15:45:15.248Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3795,
-        "reasoningTokens": 3518,
-        "totalTokens": 5180
+        "outputTokens": 2545,
+        "reasoningTokens": 2254,
+        "totalTokens": 3930
       },
       "result": {
         "sourceKey": "twz",
@@ -2696,24 +2751,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Arabian Sea",
-            "lat": 16,
-            "lon": 55,
+            "locationName": "Northern Bay of Bengal",
+            "lat": 20.5,
+            "lon": 91.5,
             "overWater": true,
-            "confidence": "low",
-            "evidenceText": "Green deployed-status label reading “USS GEORGE WASHINGTON (CVN 73)” over the northwestern Indian Ocean.",
-            "rationale": "Estimated from the water-side anchor of the visible label near the Arabian Peninsula; placed in open Arabian Sea water rather than over adjacent land."
+            "confidence": "medium",
+            "evidenceText": "The USS GEORGE WASHINGTON (CVN 73) label is anchored to the northern of two closely aligned carrier markers in the Bay of Bengal.",
+            "rationale": "Estimated from the small marker adjacent to the label, placing it offshore in the northern Bay of Bengal rather than on the nearby Bangladesh–Myanmar landmass."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Bay of Bengal, east of Sri Lanka",
-            "lat": 11,
-            "lon": 83,
+            "locationName": "Central Bay of Bengal",
+            "lat": 14.2,
+            "lon": 91.5,
             "overWater": true,
-            "confidence": "low",
-            "evidenceText": "Green deployed-status label reading “USS GEORGE H.W. BUSH (CVN 77)” beginning near Sri Lanka and extending eastward.",
-            "rationale": "Estimated from the label’s western anchor and moved slightly offshore into the Bay of Bengal to ensure the coordinate lies over open water."
+            "confidence": "medium",
+            "evidenceText": "The USS GEORGE H.W. BUSH (CVN 77) label is anchored to a separate marker south of the CVN-73 marker.",
+            "rationale": "Estimated directly from the label-adjacent marker and kept separate from CVN-73; the coordinate lies over open water in the central Bay of Bengal."
           }
         ]
       }
