@@ -2779,13 +2779,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-24T10:10:35.732Z",
+      "createdAt": "2026-12-24T17:41:12.220Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3162,
-        "reasoningTokens": 2876,
-        "totalTokens": 4547
+        "outputTokens": 2323,
+        "reasoningTokens": 2030,
+        "totalTokens": 3708
       },
       "result": {
         "sourceKey": "twz",
@@ -2795,24 +2795,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Northern Arabian Sea, southwest of Karachi",
-            "lat": 23.6,
-            "lon": 65.8,
+            "locationName": "Bay of Bengal",
+            "lat": 17.5,
+            "lon": 93.2,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green carrier marker is labeled “USS GEORGE WASHINGTON (CVN 73)*” over the northern Arabian Sea/Pakistan region.",
-            "rationale": "Estimated from the water-side portion of the large stylized marker immediately adjacent to the label; positioned offshore rather than on the nearby Pakistan/India landmass."
+            "evidenceText": "The label “USS GEORGE WASHINGTON (CVN 73)” is connected to a small green ship marker in the northeastern Bay of Bengal.",
+            "rationale": "Estimated from the marker immediately adjacent to the label and its short leader, rather than from the elongated label graphic. The coordinate lies over open water west of Myanmar."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Andaman Sea",
-            "lat": 11.5,
-            "lon": 95.3,
+            "locationName": "South China Sea west of Palawan",
+            "lat": 10,
+            "lon": 117.1,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green carrier marker is labeled “USS GEORGE H.W. BUSH (CVN 77)*” west of the Malay Peninsula.",
-            "rationale": "Estimated at the open-water portion of the marker adjacent to its label in the Andaman Sea, preserving separation from the George Washington marker."
+            "evidenceText": "The label “USS GEORGE H.W. BUSH (CVN 77)” terminates at a green ship marker near Palawan.",
+            "rationale": "Estimated from the label-adjacent marker at the eastern end of the graphic. The coordinate is placed over open water west of Palawan, avoiding the island itself."
           }
         ]
       }
