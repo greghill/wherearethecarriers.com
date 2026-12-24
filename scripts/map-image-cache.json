@@ -2735,13 +2735,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-23T21:17:05.315Z",
+      "createdAt": "2026-12-24T02:30:32.184Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 1835,
-        "reasoningTokens": 1550,
-        "totalTokens": 3220
+        "outputTokens": 3876,
+        "reasoningTokens": 3624,
+        "totalTokens": 5261
       },
       "result": {
         "sourceKey": "twz",
@@ -2751,24 +2751,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Bay of Bengal",
-            "lat": 20,
-            "lon": 91.5,
+            "locationName": "northern Arabian Sea",
+            "lat": 22,
+            "lon": 64,
             "overWater": true,
-            "confidence": "medium",
-            "evidenceText": "The map visibly labels “USS GEORGE WASHINGTON (CVN 73)” with its adjacent green marker near the northeastern Bay of Bengal.",
-            "rationale": "Estimated from the marker at the label’s eastern end and placed just offshore in the Bay of Bengal rather than on the nearby Bangladesh–Myanmar landmass."
+            "confidence": "low",
+            "evidenceText": "Green map label reads “USS GEORGE WASHINGTON (CVN 73).”",
+            "rationale": "The oversized label spans inland areas, so the estimate is anchored to the nearest consistent open-water position in the northern Arabian Sea."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Sulu Sea",
-            "lat": 8.5,
-            "lon": 118.5,
+            "locationName": "Bay of Bengal",
+            "lat": 17.5,
+            "lon": 87.2,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The map visibly labels “USS GEORGE H.W. BUSH (CVN 77)” with an adjacent green marker west of the southern Philippines.",
-            "rationale": "The marker at the label’s eastern end appears over the waters between Palawan and the southern Philippine islands; the coordinate preserves that visual placement over water."
+            "evidenceText": "Green map label reads “USS GEORGE H.W. BUSH (CVN 77).”",
+            "rationale": "Estimated from the small green ship marker adjacent to the label, positioned over the western Bay of Bengal."
           }
         ]
       }
