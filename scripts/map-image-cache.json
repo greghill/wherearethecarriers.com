@@ -2779,13 +2779,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-27T19:40:35.617Z",
+      "createdAt": "2026-12-27T23:45:17.972Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3578,
-        "reasoningTokens": 3289,
-        "totalTokens": 4963
+        "outputTokens": 2786,
+        "reasoningTokens": 2495,
+        "totalTokens": 4171
       },
       "result": {
         "sourceKey": "twz",
@@ -2795,24 +2795,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Eastern Mediterranean Sea, north of Cyprus",
-            "lat": 36,
-            "lon": 33.5,
+            "locationName": "Bay of Bengal",
+            "lat": 19,
+            "lon": 92.8,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The map visibly labels “USS GEORGE WASHINGTON (CVN 73)” beside a green position banner in the eastern Mediterranean.",
-            "rationale": "Estimated from the label-adjacent end of the banner and placed in open water between Cyprus and southern Turkey rather than on the nearby coast."
+            "evidenceText": "Map label reads “USS GEORGE WASHINGTON (CVN 73)*” with the adjacent green marker at the label’s eastern end near the Myanmar side of the Bay of Bengal.",
+            "rationale": "Estimated from the marker immediately adjoining the label; adjusted slightly offshore into open water rather than placing it on the Myanmar coastline."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea, west of India",
-            "lat": 14,
-            "lon": 72,
+            "locationName": "Sulu Sea",
+            "lat": 7,
+            "lon": 119.5,
             "overWater": true,
-            "confidence": "high",
-            "evidenceText": "The map visibly labels “USS GEORGE H.W. BUSH (CVN 77)” with its position anchor in the Arabian Sea west of India.",
-            "rationale": "The label-adjacent anchor is clearly offshore in the central-eastern Arabian Sea; the coordinate follows that anchor rather than the elongated label graphic."
+            "confidence": "medium",
+            "evidenceText": "Map label reads “USS GEORGE H.W. BUSH (CVN 77)*” with the adjacent green marker at the label’s eastern end between Borneo and the southern Philippines.",
+            "rationale": "The marker visually falls in the Sulu Sea area; coordinates preserve its position near the label while ensuring an open-water placement."
           }
         ]
       }
