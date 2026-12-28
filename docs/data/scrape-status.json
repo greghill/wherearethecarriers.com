@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-28T06:07:45.507Z",
-  "lastRunAt": "2026-12-28T06:07:45.507Z",
+  "generatedAt": "2026-12-28T17:40:34.066Z",
+  "lastRunAt": "2026-12-28T17:40:34.066Z",
   "sourceOutageGraceDays": 3,
   "sourceStatus": {
     "usni": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-28T06:07:46.750Z",
-      "lastSuccessAt": "2026-12-28T06:07:46.750Z",
+      "lastFetchedAt": "2026-12-28T17:40:35.193Z",
+      "lastSuccessAt": "2026-12-28T17:40:35.193Z",
       "firstErrorAt": null,
       "lastErrorAt": "2026-05-30T14:46:20.138Z",
       "consecutiveFailures": 0,
       "message": null
     },
     "stratfor": {
-      "status": "ok",
-      "lastFetchedAt": "2026-12-28T06:07:47.849Z",
+      "status": "error",
+      "lastFetchedAt": "2026-12-28T17:40:35.563Z",
       "lastSuccessAt": "2026-12-28T06:07:47.849Z",
-      "firstErrorAt": null,
-      "lastErrorAt": "2026-12-24T02:29:51.162Z",
-      "consecutiveFailures": 0,
-      "message": null
+      "firstErrorAt": "2026-12-28T17:40:35.563Z",
+      "lastErrorAt": "2026-12-28T17:40:35.563Z",
+      "consecutiveFailures": 1,
+      "message": "https://worldview.ranenetwork.com/sitemap.xml returned no naval update map link"
     },
     "twz": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-28T06:07:49.176Z",
-      "lastSuccessAt": "2026-12-28T06:07:49.176Z",
+      "lastFetchedAt": "2026-12-28T17:40:35.702Z",
+      "lastSuccessAt": "2026-12-28T17:40:35.702Z",
       "firstErrorAt": null,
       "lastErrorAt": "2026-09-04T22:19:40.001Z",
       "consecutiveFailures": 0,
@@ -32,8 +32,8 @@
     },
     "gonavy": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-28T06:07:49.741Z",
-      "lastSuccessAt": "2026-12-28T06:07:49.741Z",
+      "lastFetchedAt": "2026-12-28T17:40:37.163Z",
+      "lastSuccessAt": "2026-12-28T17:40:37.163Z",
       "firstErrorAt": null,
       "lastErrorAt": null,
       "consecutiveFailures": 0,
@@ -41,8 +41,8 @@
     },
     "openaiImages": {
       "status": "ok",
-      "lastFetchedAt": "2026-12-28T06:08:12.928Z",
-      "lastSuccessAt": "2026-12-28T06:08:12.928Z",
+      "lastFetchedAt": "2026-12-28T17:41:19.749Z",
+      "lastSuccessAt": "2026-12-28T17:41:19.749Z",
       "firstErrorAt": null,
       "lastErrorAt": null,
       "consecutiveFailures": 0,
