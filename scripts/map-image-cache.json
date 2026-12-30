@@ -2834,13 +2834,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-30T06:06:38.214Z",
+      "createdAt": "2026-12-30T14:15:20.623Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3375,
-        "reasoningTokens": 3085,
-        "totalTokens": 4760
+        "outputTokens": 5064,
+        "reasoningTokens": 4781,
+        "totalTokens": 6449
       },
       "result": {
         "sourceKey": "twz",
@@ -2850,24 +2850,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Arabian Sea",
-            "lat": 23.5,
-            "lon": 63.5,
+            "locationName": "Northern Arabian Sea",
+            "lat": 23.2,
+            "lon": 66.8,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green “USS GEORGE WASHINGTON (CVN 73)” marker is visible over the northwestern Indian Ocean, with its label anchored near the Arabian Sea.",
-            "rationale": "Estimated from the water-side anchor of the stylized green marker rather than its long label extending across land; the coordinate is offshore in the Arabian Sea."
+            "evidenceText": "The green “USS GEORGE WASHINGTON (CVN 73)” label is visible across the northern Indian Ocean, with its visual anchor nearest the northern Arabian Sea.",
+            "rationale": "Estimated from the label/marker placement and shifted slightly offshore to ensure the coordinate is over open water rather than Pakistan or western India."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Bay of Bengal",
-            "lat": 10.5,
-            "lon": 89.5,
+            "locationName": "Andaman Sea",
+            "lat": 11,
+            "lon": 95,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” marker is visible east of southern India in the Bay of Bengal.",
-            "rationale": "Placed at the nearby water-side anchor of the marker, not at the far end of the elongated ship-label graphic; the coordinate lies in open water."
+            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” label and adjacent ship marker are visible near the eastern Bay of Bengal and Andaman Sea.",
+            "rationale": "The coordinate follows the marker adjacent to the label and is placed east of the Andaman Islands over open water."
           }
         ]
       }
