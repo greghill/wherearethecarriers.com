@@ -2834,13 +2834,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-30T21:16:51.043Z",
+      "createdAt": "2026-12-31T02:34:05.676Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3798,
-        "reasoningTokens": 3497,
-        "totalTokens": 5183
+        "outputTokens": 3331,
+        "reasoningTokens": 3045,
+        "totalTokens": 4716
       },
       "result": {
         "sourceKey": "twz",
@@ -2850,24 +2850,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Eastern Mediterranean Sea",
-            "lat": 35.8,
-            "lon": 31.7,
+            "locationName": "Northern Bay of Bengal",
+            "lat": 19.6,
+            "lon": 93.1,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green label reading “USS GEORGE WASHINGTON (CVN 73)” is anchored at its left end in the eastern Mediterranean, near the waters south of Turkey and west of Cyprus.",
-            "rationale": "Estimated from the geographic anchor at the left end of the stylized green label bar. The coordinate was placed in open Mediterranean water rather than on the nearby Turkish or Cypriot landmass."
+            "evidenceText": "Visible green callout labeled “USS GEORGE WASHINGTON (CVN 73)” with its anchor near the northern Bay of Bengal.",
+            "rationale": "Estimated from the callout’s adjacent anchor and shifted slightly offshore to ensure the coordinate lies over Bay of Bengal water rather than the Myanmar coast."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Arabian Sea",
-            "lat": 12.8,
-            "lon": 71,
+            "locationName": "Eastern Bay of Bengal",
+            "lat": 15.3,
+            "lon": 94.4,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The green label reading “USS GEORGE H.W. BUSH (CVN 77)” begins over the Arabian Sea southwest of India.",
-            "rationale": "Estimated from the left-hand anchor of the carrier’s green label bar, not its far end. The returned point is in open water west of India."
+            "evidenceText": "Visible green callout labeled “USS GEORGE H. W. BUSH (CVN 77)” with a separate anchor south of the CVN-73 position.",
+            "rationale": "Placed at the callout anchor in open water west of Myanmar, preserving the map’s visible north-south separation from CVN-73."
           }
         ]
       }
