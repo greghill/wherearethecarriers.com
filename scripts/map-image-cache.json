@@ -2828,19 +2828,63 @@
         ]
       }
     },
+    "gpt-5.6-sol|https://worldview.ranenetwork.com/content/analysis/2026-12-30/u-s-naval-update-map-dec-31-2026/0fa18a429d29a4cd|https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261230-20display.png|2026-12-31": {
+      "sourceKey": "stratfor",
+      "model": "gpt-5.6-sol",
+      "imageUrl": "https://cdn.ranenetwork.com/2026/static/image/naval-20update-20map-2020261230-20display.png",
+      "articleUrl": "https://worldview.ranenetwork.com/content/analysis/2026-12-30/u-s-naval-update-map-dec-31-2026/0fa18a429d29a4cd",
+      "publishedAt": "2026-12-31",
+      "createdAt": "2026-12-31T10:39:35.351Z",
+      "usage": {
+        "inputTokens": 3456,
+        "cachedInputTokens": 0,
+        "outputTokens": 1593,
+        "reasoningTokens": 1285,
+        "totalTokens": 5049
+      },
+      "result": {
+        "sourceKey": "stratfor",
+        "imageUrl": "https://worldview.ranenetwork.com/content/analysis/2026-12-30/u-s-naval-update-map-dec-31-2026/0fa18a429d29a4cd",
+        "publishedAt": "2026-12-31",
+        "carriers": [
+          {
+            "hull": "CVN-71",
+            "name": "USS Theodore Roosevelt",
+            "locationName": "Arabian Sea",
+            "lat": 16.8,
+            "lon": 64.3,
+            "overWater": true,
+            "confidence": "high",
+            "evidenceText": "The orange label “CVN 71” is adjacent to the left of two separate dark-orange current-position dots in the Arabian Sea.",
+            "rationale": "Used the left dark-orange dot immediately beside the CVN 71 label, rather than the nearby blue/teal LHD markers or trails. The estimated point is over open water southeast of Oman."
+          },
+          {
+            "hull": "CVN-77",
+            "name": "USS George H.W. Bush",
+            "locationName": "Arabian Sea",
+            "lat": 17,
+            "lon": 68,
+            "overWater": true,
+            "confidence": "high",
+            "evidenceText": "The orange label “CVN 77” appears directly above the right-hand dark-orange current-position dot in the Arabian Sea.",
+            "rationale": "Used the right dark-orange dot touching the CVN 77 label and preserved its separation from CVN-71. The estimated point is over open water west of India."
+          }
+        ]
+      }
+    },
     "gpt-5.6-sol|https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026|https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85|2026-10-27": {
       "sourceKey": "twz",
       "model": "gpt-5.6-sol",
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2026-12-31T02:34:05.676Z",
+      "createdAt": "2026-12-31T10:40:01.301Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 3331,
-        "reasoningTokens": 3045,
-        "totalTokens": 4716
+        "outputTokens": 2208,
+        "reasoningTokens": 1925,
+        "totalTokens": 3593
       },
       "result": {
         "sourceKey": "twz",
@@ -2850,24 +2894,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Northern Bay of Bengal",
-            "lat": 19.6,
-            "lon": 93.1,
+            "locationName": "Northern Bay of Bengal, off eastern India",
+            "lat": 20.8,
+            "lon": 87.1,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Visible green callout labeled “USS GEORGE WASHINGTON (CVN 73)” with its anchor near the northern Bay of Bengal.",
-            "rationale": "Estimated from the callout’s adjacent anchor and shifted slightly offshore to ensure the coordinate lies over Bay of Bengal water rather than the Myanmar coast."
+            "evidenceText": "The green label “USS GEORGE WASHINGTON (CVN 73)” terminates at a carrier symbol near the northern Bay of Bengal.",
+            "rationale": "Estimated from the carrier symbol adjacent to the label’s eastern end and placed just offshore in open water rather than on the nearby Indian coastline."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
-            "locationName": "Eastern Bay of Bengal",
-            "lat": 15.3,
-            "lon": 94.4,
+            "locationName": "Central Bay of Bengal",
+            "lat": 13.8,
+            "lon": 86.8,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "Visible green callout labeled “USS GEORGE H. W. BUSH (CVN 77)” with a separate anchor south of the CVN-73 position.",
-            "rationale": "Placed at the callout anchor in open water west of Myanmar, preserving the map’s visible north-south separation from CVN-73."
+            "evidenceText": "The green label “USS GEORGE H.W. BUSH (CVN 77)” is anchored beside a carrier symbol in the central Bay of Bengal.",
+            "rationale": "The position follows the symbol immediately adjacent to the label, south of CVN-73, and lies in open water."
           }
         ]
       }
