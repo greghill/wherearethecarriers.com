@@ -2878,13 +2878,13 @@
       "imageUrl": "https://www.twz.com/wp-content/uploads/2026/10/TWZ-Carrier-Fleet-Tracker-As-Of-October-6-2026-Top.png?w=768&h=432&quality=85",
       "articleUrl": "https://www.twz.com/sea/where-are-the-aircraft-carriers-october-27-2026",
       "publishedAt": "2026-10-27",
-      "createdAt": "2027-01-01T23:30:20.688Z",
+      "createdAt": "2027-01-02T05:56:46.468Z",
       "usage": {
         "inputTokens": 1385,
         "cachedInputTokens": 0,
-        "outputTokens": 2574,
-        "reasoningTokens": 2283,
-        "totalTokens": 3959
+        "outputTokens": 2878,
+        "reasoningTokens": 2588,
+        "totalTokens": 4263
       },
       "result": {
         "sourceKey": "twz",
@@ -2894,24 +2894,24 @@
           {
             "hull": "CVN-73",
             "name": "USS George Washington",
-            "locationName": "Arabian Sea, southwest of Pakistan",
-            "lat": 23.8,
-            "lon": 67.2,
+            "locationName": "Gulf of Oman",
+            "lat": 25.4,
+            "lon": 62.5,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The label “USS GEORGE WASHINGTON (CVN 73)” is anchored beside a small green deployed-carrier marker in the northeastern Arabian Sea.",
-            "rationale": "Estimated from the marker immediately adjacent to the label, rather than from the elongated label banner; the coordinate was kept offshore in the Arabian Sea."
+            "evidenceText": "The green “USS GEORGE WASHINGTON (CVN 73)” label is anchored beside a small carrier marker in the northwestern Arabian Sea/Gulf of Oman.",
+            "rationale": "The marker adjacent to the label plots offshore south of Iran and west of Pakistan; the estimated coordinate is over Gulf of Oman water."
           },
           {
             "hull": "CVN-77",
             "name": "USS George H.W. Bush",
             "locationName": "Andaman Sea",
-            "lat": 13.6,
-            "lon": 94.4,
+            "lat": 12.1,
+            "lon": 95.2,
             "overWater": true,
             "confidence": "medium",
-            "evidenceText": "The label “USS GEORGE H.W. BUSH (CVN 77)” is anchored beside a small green deployed-carrier marker west of mainland Southeast Asia.",
-            "rationale": "The adjacent marker plots in open water between the Andaman Islands and Myanmar; the coordinate represents that marker rather than the center of the label banner."
+            "evidenceText": "The green “USS GEORGE H.W. BUSH (CVN 77)” label is anchored beside a carrier marker east of the Andaman and Nicobar Islands.",
+            "rationale": "The adjacent marker plots in the Andaman Sea rather than on the more distant end of the label graphic; the estimated coordinate is over open water."
           }
         ]
       }
